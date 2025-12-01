@@ -1,0 +1,122 @@
+﻿/* Дополнительные стили, не покрываемые Bootstrap */
+
+/* Кастомные стили для карточек */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15) !important;
+    }
+
+/* Анимация для навигации */
+.navbar-nav .nav-link {
+    position: relative;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+    .navbar-nav .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: #fff;
+        transition: width 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover::after {
+        width: 100%;
+    }
+
+/* Стили для медиа элементов */
+.ratio audio, .ratio video {
+    background-color: #f8f9fa;
+    border-radius: 0.25rem;
+}
+
+/* Кастомные стили для таблицы */
+.table-hover tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.1) !important;
+}
+
+/* Стили для формы */
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Анимация для кнопок */
+.btn {
+    transition: all 0.3s ease;
+}
+
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+/* Логотип в навигации */
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: rotate(15deg);
+}
+
+/* Адаптивные корректировки */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 1.5rem;
+    }
+
+    footer .col-md-6 {
+        margin-bottom: 1.5rem;
+    }
+
+    .navbar-collapse {
+        padding-top: 1rem;
+    }
+}
+/* styles.css */
+
+/* Дополнительные стили для выделения столбцов таблицы */
+#table th {
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+    #table th.active-column {
+        position: relative;
+        z-index: 1;
+    }
+
+#table td, #table th {
+    transition: box-shadow 0.3s ease;
+}
+
+/* Стили для модального окна aside */
+aside {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+    aside:hover {
+        transform: translateY(-2px);
+    }
+
+/* Стили для выделения активной секции */
+section {
+    transition: background-color 0.3s ease;
+}
+
+/* Стили для полей формы при анимации */
+input, textarea {
+    transition: background-color 0.3s ease;
+}
+

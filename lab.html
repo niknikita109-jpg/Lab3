@@ -1,0 +1,251 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Пример семантической страницы с Bootstrap</title>
+    <!-- Подключение Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Собственные стили -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="print.css" media="print">
+    <script src="script.js" defer></script>
+</head>
+<body class="page light-theme">
+    <!-- Навигационная панель Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="gptlogo.png" alt="Логотип компании" width="50" class="d-inline-block align-top rounded-circle me-2">
+                HTML-сайт
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Услуги</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <!-- Секции контента в виде карточек Bootstrap -->
+        <section id="home" class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title">Главная</h2>
+                <p class="card-text">Это главная страница нашего сайта, где вы можете найти основную информацию.</p>
+                <figure class="text-center">
+                    <img src="panda.jpg" alt="Иллюстрация" class="img-fluid rounded" style="max-width: 300px;">
+                    <figcaption class="figure-caption text-center">Это панда</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="about" class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title">О нас</h2>
+                <p class="card-text">Здесь вы можете узнать больше о нашей компании и нашей работе.</p>
+                <aside class="card bg-light mt-3">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Дополнительная информация</h3>
+                        <p class="card-text">Мы работаем с 2020 года и предлагаем лучшие услуги на рынке.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="services" class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title">Услуги</h2>
+                <p class="card-text">Мы предлагаем широкий спектр услуг для наших клиентов.</p>
+                <aside class="card bg-light mt-3">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Дополнительные блоки информации</h3>
+                        <p class="card-text">Вы можете ознакомиться с нашими услугами более подробно на соответствующих страницах.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Форма контактов с Bootstrap -->
+        <section id="contact" class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title">Контакты</h2>
+                <p class="card-text">Свяжитесь с нами по электронной почте или телефону.</p>
+
+                <form action="#" method="post" class="row g-3">
+                    <div class="col-md-6">
+                        <label for="name" class="form-label">Ваше имя:</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">Электронная почта:</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="phone" class="form-label">Телефон:</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="url" class="form-label">URL:</label>
+                        <input type="url" class="form-control" id="url" name="url" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="color" class="form-label">Цвет:</label>
+                        <input type="color" class="form-control form-control-color" id="color" name="color">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="date" class="form-label">Дата:</label>
+                        <input type="date" class="form-control" id="date" name="date" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="number" class="form-label">Число (от 1 до 100):</label>
+                        <input type="number" class="form-control" id="number" name="number" min="1" max="100" required>
+                    </div>
+                    <div class="col-12">
+                        <label for="message" class="form-label">Сообщение:</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Медиа контент с Bootstrap -->
+        <section id="media" class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title">Медиа</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <h3 class="h5">Аудиозапись</h3>
+                        <div class="ratio ratio-16x9 bg-light rounded">
+                            <audio controls class="w-100">
+                                <source src="ot vinta.mp3" type="audio/mpeg">
+                                Песня от винта.
+                            </audio>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h5">Видеозапись</h3>
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100">
+                                <source src="от винта.mp4" type="video/mp4">
+                                Серия смешариков от винта.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+        <!-- Таблица с Bootstrap -->
+        <section id="table" class="card mb-4 shadow-sm">
+            <div class="card-body">
+                <h2 class="card-title">Пример таблицы</h2>
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <caption class="text-center fw-bold">Технические характеристики устройств</caption>
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Модель</th>
+                                <th>Процессор</th>
+                                <th>ОЗУ</th>
+                                <th>Память</th>
+                                <th>Экран</th>
+                                <th>Цена</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Device A</th>
+                                <td>Snapdragon 888</td>
+                                <td>8 ГБ</td>
+                                <td>128 ГБ</td>
+                                <td>6.5" AMOLED</td>
+                                <td>$799</td>
+                            </tr>
+                            <tr>
+                                <th>Device B</th>
+                                <td>Exynos 2100</td>
+                                <td>12 ГБ</td>
+                                <td>256 ГБ</td>
+                                <td>6.8" Dynamic AMOLED</td>
+                                <td>$999</td>
+                            </tr>
+                            <tr>
+                                <th>Device C</th>
+                                <td>A14 Bionic</td>
+                                <td>6 ГБ</td>
+                                <td>128 ГБ</td>
+                                <td>6.1" Super Retina XDR</td>
+                                <td>$899</td>
+                            </tr>
+                            <tr>
+                                <th>Device D</th>
+                                <td>Dimensity 1200</td>
+                                <td>8 ГБ</td>
+                                <td>256 ГБ</td>
+                                <td>6.67" AMOLED</td>
+                                <td>$599</td>
+                            </tr>
+                            <tr>
+                                <th>Device E</th>
+                                <td>Snapdragon 870</td>
+                                <td>12 ГБ</td>
+                                <td>512 ГБ</td>
+                                <td>6.7" Fluid AMOLED</td>
+                                <td>$699</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал с Bootstrap -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2 class="h5">О сайте</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Наша команда</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Контакты</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="h5">Правовая информация</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Условия использования</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Авторские права</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <small>&copy; 2025 HTML-сайт. Все права защищены.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
